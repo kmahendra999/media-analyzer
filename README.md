@@ -4,9 +4,7 @@ A local-first media library that understands what is in your photos, videos, rec
 documents, and lets you search all of them in plain language. Every model runs on your own
 machine; nothing is uploaded.
 
-Media Analyzer is an independent implementation of the *idea* behind tools like
-[Colibri](https://colibri-project.eu/features.html): many small specialist models instead of one
-large one. It shares no code, branding or assets with that product.
+Media Analyzer uses many small specialist models instead of one large one.
 
 ## Run it
 
